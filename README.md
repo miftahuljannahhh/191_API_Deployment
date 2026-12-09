@@ -1,14 +1,21 @@
 Register 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/025b7f77-a946-4109-b9a1-333065733278" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/96ae33c7-e7d5-4b91-b968-44c845a5b8ff" />
+
 Login
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/d4a34d43-cb1a-4448-9b88-a28891c55a34" />
-Bareer token
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/fd410ff1-1cdc-4908-885a-facef8a93d23" />
-POST Komik
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/2c6cf1dd-1a34-4cdd-bde2-255f4e7bc7f2" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/b9eaa13b-4634-4ca2-a236-c7fc8977bb60" />
+
+Bareer token dan POST Komik
+<img width="960" height="600" alt="Screenshot 2026-12-09 184750" src="https://github.com/user-attachments/assets/d31b25eb-687e-47d6-a729-637dbfc56feb" />
+
 GET Komik
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/8a03ba39-5fe1-414f-a3a5-86eabfc9d333" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/b857f180-44e6-42d5-8fd6-2e83314b010f" />
+
 PUT Komik
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/8373c1fd-bb6f-4126-bb74-ab212c3e6384" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/8b720e4e-9d69-48f2-9ca9-9a894b252dc5" />
+
 DELETE Komik
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/afd6e795-2ad9-47ff-a744-00ba95c1961c" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/a61f4fef-63c0-4c0a-b51c-1a579b123add" />
+
+
+DASHBORD VERCEL
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/04bcfa00-8751-4262-b771-3323d76d1ecc" />
